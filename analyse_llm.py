@@ -1,4 +1,4 @@
-### Pour lancer le code : uv run python -c 'from pathlib import Path; p = Path("analyse_llm.py"); p.write_text(p.read_text(encoding="utf-8").replace("gemini-2.5-flash", "gemini-flash-lite-latest"), encoding="utf-8")' && uv run analyse_llm.py 3
+### Pour lancer le code : uv run python -c 'from pathlib import Path; p = Path("analyse_llm.py"); p.write_text(p.read_text(encoding="utf-8").replace("gemini-flash-lite-latest", "gemini-flash-lite-latest"), encoding="utf-8")' && uv run analyse_llm.py 3
 ## Adapter le 3 de la fin en focus sur le thème souhaité (1 à 5). Le script génère un fichier HTML et un fichier Markdown
 
 

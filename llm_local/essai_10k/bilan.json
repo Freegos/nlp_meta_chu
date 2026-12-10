@@ -1,0 +1,50 @@
+{
+  "articles": 10000,
+  "embedding": "NeuML/pubmedbert-base-embeddings",
+  "llm": "Qwen/Qwen3-4B",
+  "durees_s": {
+    "chargement": 96.1,
+    "embeddings": 86.8,
+    "kmeans": 0.7,
+    "llm": 517.5,
+    "figures": 1.9,
+    "nmf": 5.9
+  },
+  "accord_apres_appariement": 0.459,
+  "ari": 0.26,
+  "nmi": 0.354,
+  "appariement": [
+    {
+      "nmf": "cells, cell, expression",
+      "bert": "Mécanismes immunitaires et pathologies"
+    },
+    {
+      "nmf": "health, research, care",
+      "bert": "Traitement des maladies neurologiques et oncologiques"
+    },
+    {
+      "nmf": "properties, structure, water",
+      "bert": "Propriétés des matériaux à l'échelle nanométrique"
+    },
+    {
+      "nmf": "mg, effects, effect",
+      "bert": "Thérapies ciblées et matériaux biomédicaux"
+    },
+    {
+      "nmf": "gene, genes, protein",
+      "bert": "Biodiversité et adaptation"
+    },
+    {
+      "nmf": "95, survival, risk",
+      "bert": "Traitement des maladies chroniques et cancers"
+    },
+    {
+      "nmf": "diagnosis, surgical, surgery",
+      "bert": "Chirurgie orthopédique et traumatologie"
+    },
+    {
+      "nmf": "virus, infection, hiv",
+      "bert": "Imagerie cérébrale et cognition"
+    }
+  ]
+}

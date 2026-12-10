@@ -1,0 +1,40 @@
+Rapport
+
+# introduction
+## recherche = avancer la medecine
+## publication = argent et financement de la recherche
+## pubmed = base de données mondiales biomédicale
+## evolution des suejts = metarecherche
+## place des femmes dans la recherche car souvent invisibilisée
+## étude rétrospective exhaustive de l'ensemble des papiesr en france pour voir si nécessité de prooposer des modifications du financement pour plus de jsutice sociale
+
+
+# methodes
+## scrapper ; api
+## nettoyage des données -> titre + abstract seulement ; suppression des résumé trop courts ; découpage de liste des auteurs + affiliation quand dispo ; deduction du genre avec bibliothèque gender guesser
+## analyse TF IDF permettant d'extraire la liste des mots utiles
+## extraction de 8 thèmes à partir de là = NMF et attribution du thème à chaque papier = NMF car le moins couteux en GPU
+### selection des 5 articles les plus intéressants par thème
+## envoie de ces papiers à LLM et analyse des thèmes
+
+
+# resultats
+## analyse quantitative des thèmes
+### fig_1 de plus en plus d'article (attention est-ce un biais d'enregistrement avec l'arrivée d'internet ?) ; pic de publication au covid
+### fig 2 majoration du nombre d'auteurs par papier, median passe de 2-3 à 8, pour un même financement papier = moins de rémunération de chaque auteur
+### fig 3, 4 certain thèmes semblent disparaitre exemple thème viro = 7 avec regain en 2020 avec covid probablement reflet d'une amélioration de la prise en soins de ces maladies (VIH controlée ; VHB et VHC guéri) ; cancer de plus en plus financé ; on paralait peu des FDR il y a 20 ans contraitremetn à aujourd'hui, santé pu aussi ; 
+
+## analyse par topique
+### topics ne recouvrent pas directmeent les spécialités médicales ou les exercices : il n'y a pas de spécialistes qui publient beaucoup et d'autres non.
+### thèmes pas toujours très homogènes en ce sens que FdR comprend autant cessation du tabac pendant grossesse que glaucome chez apnée du sommeil.
+
+## analyse du genre
+### fig_5 : femme entre 20 et 40 % jusqu'en 2000, et stable autour de 40 % depuis avec impression de plateau/plafond de verre.
+### fig_6 ordre des atueurs stable dans le temps chez les femmes, mais un peu plus de dernier auteur, c'est ce qui augmente le plus mais surtout prédominant een premier auteur
+### fig_7 : rapport premier/dernier auteur relativement stable mais impression qu'un peu plus de femme encadre des femme (part verte en bas) et femme encadre plus d'homme
+### fig_8 un seul thème avec plus de 50 % de femme autrice en 1er auteur = T1 sur finalement de la biologie cellulaire et presque 50% pour T5 sur la bio mol = cantonnement au laboratoir e?
+
+# interpretation & conclusion
+- femmes présentent depuis longtemps mais bloque à 40 %, quel mesure pour les accomapgner à aller plus loin ?
+- les topics varient à travers le temps et semblent correspondre à l'évolution de la société
+- analyse NMF recouvre de manière surprenante les topics, possiblement rediscuter de méthodes alternatives (plus couteuses ?) comme LLM pour tout.

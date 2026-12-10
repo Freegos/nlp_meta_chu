@@ -1,0 +1,23 @@
+﻿Downloading cpython-3.12.16-windows-x86_64-none (download) (21.3MiB)
+ Downloaded cpython-3.12.16-windows-x86_64-none (download)
+Downloading torch (2.6GiB)
+Downloading numpy (12.0MiB)
+Downloading pandas (10.2MiB)
+Downloading fonttools (2.8MiB)
+Downloading pillow (6.9MiB)
+Downloading setuptools (1.0MiB)
+Downloading hf-xet (4.0MiB)
+Downloading scikit-learn (8.2MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading matplotlib (8.9MiB)
+Downloading scipy (35.0MiB)
+ Downloaded pydantic-core
+ Downloaded hf-xet
+ Downloaded fonttools
+ Downloaded setuptools
+ Downloaded pillow
+ Downloaded matplotlib
+ Downloaded scikit-learn
+ Downloaded numpy
+ Downloaded pandas
+ Downloaded scipy
